@@ -45,7 +45,7 @@ Ideas for use cases are also listed here.
 
 ## 3. Introduction to Each Sansa Series
 
-The following overview reflects each repository's `develop` branch README, design materials, code and test structure, checked on 2026-11-20. Status descriptions are summaries, not claims of production readiness or completed releases. Consult each repository's specifications, tests and worklogs for details.
+The following overview reflects each repository's `develop` branch README, design materials, code and test structure, checked on 2026-11-20 for the original seven projects and on 2026-12-22 for SansaCortexLab and SansaWorkSpace. Status descriptions are summaries, not claims of production readiness or completed releases. Consult each repository's specifications, tests and worklogs for details.
 
 <table>
 
@@ -87,6 +87,20 @@ A creation, conversion, validation and AI preprocessing environment built around
 
 <tr><td>
 
+### [SansaCortexLab](https://github.com/mayusaki3/SansaCortexLab)
+
+An AI foundation that enables AI specialists with different areas of expertise to collaborate on intellectual tasks, much like a human creative team. The project explores specialist collaboration, knowledge and memory management, and analysis and direct editing of existing LLMs.
+
+SansaVRM Studio AI is the intended first application, while the AI foundation is being developed independently.
+
+### Current Status
+- Basic design and verification environment setup (Azure connectivity and read access verified; AI runtime not yet implemented)
+
+`Specialist AI` `AI Collaboration` `LLM` `Model Editing` `Rust` `Python` `Azure`
+</td></tr>
+
+<tr><td>
+
 ### [SansaXR](https://github.com/mayusaki3/SansaXR)
 
 XR runtime, OpenXR tracking, multiplayer, synchronization and interaction. Demo 1 compares native implementations in O3DE and Godot against shared requirements before defining common engine boundaries.
@@ -107,6 +121,20 @@ SansaXR world management: fog-covered undefined regions, geographic cells, photo
 - World-management design (pre-implementation)
 
 `World Management` `Fog World` `Spatial Cells` `Instances` `Access Control` `Gimmick Sync`
+</td></tr>
+
+<tr><td>
+
+### [SansaWorkSpace](https://github.com/mayusaki3/SansaWorkSpace)
+
+An XR workspace foundation for individual and collaborative PC-based work. Planned features include virtual tablets for PC windows, screen and interaction sharing, virtual input devices, projectors and event operation support.
+
+The initial target platforms are Windows, VRChat and SteamVR, with future expansion to SansaXR also envisioned.
+
+### Current Status
+- Requirements definition (pre-implementation)
+
+`XR Workspace` `VRChat` `SteamVR` `Virtual Tablets` `Collaboration` `PC Integration`
 </td></tr>
 
 <tr><td>
